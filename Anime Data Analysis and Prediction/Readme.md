@@ -66,6 +66,4 @@ Regression is appropriate because the target is continuous.
 
 The serialized model from the notebook is **`anime_rating_model.pkl`** (regularized Random Forest in the final training cell).
 
-## Authors
 
-- Created by [@Priyankesh](https://github.com/priyankeshh), GSSoC 2024
